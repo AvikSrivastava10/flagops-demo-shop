@@ -58,3 +58,5 @@ Two rules keep the pull requests that remove a flag green:
 
 - Code that only a retiring branch uses lives in its own module, with its test next to it, so the pull request that deletes the module deletes the test too.
 - Tests of modules that stay assert only the behaviour that Production serves today.
+
+Scanned by FlagOps' live suite.
