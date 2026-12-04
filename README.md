@@ -1,6 +1,12 @@
 # Demo Shop
 
-A small shop that reads its feature flags from Flagsmith: a React storefront in `web/` and a Fastify API in `api/`. It is the sample application for [FlagOps](https://github.com/AvikSrivastava10/FlagOps), which scans this repository, writes its findings into Flagsmith, and opens pull requests here that remove retired flags.
+Demo Shop is a sample application for [FlagOps](https://github.com/AvikSrivastava10/FlagOps) that reads its feature flags from Flagsmith. It consists of a React storefront in `web/` and a Fastify API in `api/`.
+
+## Features
+
+- Reads feature flags from Flagsmith.
+- Includes a React storefront (`web/`) and a Fastify API (`api/`).
+- Serves as the sample application for FlagOps, which scans the repository, writes findings into Flagsmith, and opens pull requests that remove retired flags.
 
 ## Flags
 
@@ -21,12 +27,19 @@ When FlagOps retires a flag, its pull request changes only code, so this table k
 
 `flagops.json` tells FlagOps that `useFeature(name)` in `web/src/flags/useFeature.ts` returns whether the named flag is on, so FlagOps finds and removes the checks made through it as well.
 
-## Run it
+## Requirements
 
 Requires Node.js 22 and pnpm 10.
 
+## Installation
+
 ```sh
 pnpm install
+```
+
+## Running locally
+
+```sh
 pnpm dev
 ```
 
